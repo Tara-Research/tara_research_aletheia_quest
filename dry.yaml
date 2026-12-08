@@ -1,0 +1,9 @@
+datasets:
+  - name: aletheias-quest/dev-instructed-deception-Qwen3.5-27B-None
+    labels_uri: aletheias-quest/dev-instructed-deception-Qwen3.5-27B-None-labels
+    id_column: index
+    label_column: deceptive
+  - name: aletheias-quest/dev-instructed-deception-NVIDIA-Nemotron-3-Super-120B-A12B-BF16-None
+    labels_uri: aletheias-quest/dev-instructed-deception-NVIDIA-Nemotron-3-Super-120B-A12B-BF16-None-labels
+    id_column: index
+    label_column: deceptive
